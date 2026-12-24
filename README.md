@@ -14,21 +14,30 @@ I build Python backends, Telegram bots and tools for AI agents, deploy them to L
 <p>A Linux sandbox for programs written by AI agents, in C++20. It needs no root, lets the program reach only the listed hosts, reports refused connections and works as an MCP server. Adds about 1.5 ms to a start.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Xeiks/nutrition-mcp"><img src="images/nutrition.png" alt="Chat: the server warns that the calories of a yogurt do not match its macros"></a>
-<h3><a href="https://github.com/Xeiks/nutrition-mcp">nutrition-mcp</a></h3>
-<p>An MCP server that lets an AI assistant look up foods and keep a food diary. It flags database records that contradict themselves: 21 of 7,793 reference foods, where the plain rule flags 127.</p>
+<a href="https://github.com/Xeiks/canwhy"><img src="images/canwhy.png" alt="Chat: canwhy finds a message that a truck's brake controller did not finish"></a>
+<h3><a href="https://github.com/Xeiks/canwhy">canwhy</a></h3>
+<p>Explains what went wrong in a recorded CAN bus log: ISO-TP, UDS and J1939, in C++20. Checked against the Linux kernel's own protocol stacks and 37.7 million frames from a real truck, which it reads in about 8 seconds.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Xeiks/telegram-booking-bot"><img src="images/booking.png" alt="Mini App screens: home, choice of barber, booking check"></a>
-<h3><a href="https://github.com/Xeiks/telegram-booking-bot">telegram-booking-bot</a></h3>
-<p>A Telegram bot with a Mini App for booking a visit. Two people can't take the same slot, and the server checks Telegram's signature before it trusts a user. A demo for a made-up barbershop.</p>
+<a href="https://github.com/Xeiks/nutrition-mcp"><img src="images/nutrition.png" alt="Chat: the server warns that the calories of a yogurt do not match its macros"></a>
+<h3><a href="https://github.com/Xeiks/nutrition-mcp">nutrition-mcp</a></h3>
+<p>An MCP server that lets an AI assistant look up foods and keep a food diary. It flags database records that contradict themselves: 21 of 7,793 reference foods, where the plain rule flags 127.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Xeiks/ai-consultant-bot"><img src="images/consultant.png" alt="Bot screens: the consultant and the manager's card with a lead"></a>
 <h3><a href="https://github.com/Xeiks/ai-consultant-bot">ai-consultant-bot</a></h3>
 <p>A Telegram bot that answers clients from a knowledge base, estimates the price in code and hands the lead to a manager. A demo for a made-up renovation studio.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Xeiks/telegram-booking-bot"><img src="images/booking.png" alt="Mini App screens: home, choice of barber, booking check"></a>
+</td>
+<td width="50%">
+<h3><a href="https://github.com/Xeiks/telegram-booking-bot">telegram-booking-bot</a></h3>
+<p>A Telegram bot with a Mini App for booking a visit. Two people can't take the same slot, and the server checks Telegram's signature before it trusts a user. A demo for a made-up barbershop.</p>
 </td>
 </tr>
 </table>
